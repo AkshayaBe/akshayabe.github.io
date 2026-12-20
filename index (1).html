@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akshaya Banoth portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one narrow editorial column, left-aligned, numbered sections, metrics in mono as the visual anchor. */
+:root{
+  --paper:#f5f6f4; --card:#ffffff; --ink:#15212b; --muted:#5a6772; --line:#dde2e0;
+  --accent:#0d5c8c; --accent-soft:#e3eef5; --mark:#c98a0b;
+  --display:'Times New Roman',Times,serif; --body:'Times New Roman',Times,serif; --mono:'IBM Plex Mono',ui-monospace,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0f171d; --card:#16212a; --ink:#e7edf0; --muted:#9aa9b4; --line:#26343f;
+  --accent:#dccdab; --accent-soft:#14303f; --mark:#e0aa3a; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#0f171d; --card:#16212a; --ink:#e7edf0; --muted:#9aa9b4; --line:#26343f;
+  --accent:#dccdab; --accent-soft:#14303f; --mark:#e0aa3a; color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.brand{font:700 18px var(--display);color:var(--ink);text-decoration:none}
+.nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;font-size:15px}
+.nav ul a{color:var(--muted);text-decoration:none}
+.nav ul a:hover{color:var(--ink)}
+@media (max-width:620px){.nav ul li:nth-child(n+4){display:none}.nav ul{gap:14px}}
+</style>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#home">Akshaya Banoth</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#more">Beyond</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<style>
+.hero{padding:72px 0 48px}
+.kicker{font:italic 400 18px var(--body);color:var(--muted);margin:0 0 14px}
+.hero h1{font-size:clamp(38px,7vw,64px);line-height:1.04;letter-spacing:-.02em;font-weight:700}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.lede{max-width:60ch;margin:24px 0 0;font-size:19px;color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;margin:40px 0 0;border-top:1px solid var(--line)}
+.facts div{padding:16px 16px 0 0}
+.facts dt{font:italic 400 15px var(--body);color:var(--muted)}
+.facts dd{margin:4px 0 0;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-block;padding:11px 20px;border-radius:3px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--paper)}
+.btn.ghost{color:var(--accent)}
+.btn:hover{filter:brightness(1.08)}
+</style>
+<main>
+<section class="hero page" data-page="home">
+  <div class="wrap">
+    <p class="kicker">Data and Business Analytics</p>
+    <h1>I Turn Messy Data into <em>Decisions</em> You Can Act On.</h1>
+    <p class="lede">I'm an engineering graduate who moved into analytics through internships in market research, fintech and data science. I work in Python, SQL and Power BI, and I'm looking for an analyst role at a product-led company.</p>
+    <dl class="facts">
+      <div><dt>Education</dt><dd>B.Tech in Electrical and Electronics Engineering, VNRVJIET, 2026</dd></div>
+      <div><dt>Looking For</dt><dd>Product, Data or Business Analyst roles</dd></div>
+      <div><dt>Based In</dt><dd>Hyderabad, open to Bengaluru and Mumbai</dd></div>
+    </dl>
+    <div class="cta">
+      <a class="btn primary" href="#work">See my work</a>
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+    <nav class="explore" aria-label="Portfolio pages" style="margin-top:56px">
+      <a class="tile" href="#work"><span>01</span><h3>Work</h3><p>Worldview, Frost &amp; Sullivan, Finlatics and Atlast.</p></a>
+      <a class="tile" href="#projects"><span>02</span><h3>Projects and Skills</h3><p>Six projects, from a pricing model to a hydrogen-cell market study, plus SQL, Python, Power BI and the models I use.</p></a>
+      <a class="tile" href="#more"><span>04</span><h3>Certifications and Leadership</h3><p>Courses completed, the clubs and events I ran, and my hobbies and interests.</p></a>
+    </nav>
+  </div>
+</section>
+
+<style>
+.sec{padding:48px 0 64px}
+.page[hidden]{display:none}
+.nav ul a[aria-current="page"]{color:var(--ink);box-shadow:0 2px 0 var(--accent)}
+.nav ul a{padding:6px 0}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;padding:8px 0 72px}
+.tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:20px;text-decoration:none;color:var(--ink);transition:border-color .15s}
+.tile:hover{border-color:var(--accent)}
+.tile span{display:none}
+.tile h3{font-size:21px;margin:6px 0 4px}
+.tile p{margin:0;color:var(--muted);font-size:15px;line-height:1.45}
+.next{display:flex;justify-content:space-between;gap:16px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line);font-weight:500}
+.next a{text-decoration:none}
+.sec-h{display:flex;align-items:baseline;gap:14px;margin-bottom:28px}
+.sec-h span{display:none}
+.sec-h h2{font-size:clamp(26px,4vw,34px);letter-spacing:-.01em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.card .tag{font:italic 400 15px var(--body);color:var(--muted)}
+.card h3{font-size:21px;line-height:1.25}
+.card p{margin:0;color:var(--muted);font-size:17px}
+.metric{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.metric b{font:500 20px var(--mono);color:var(--accent);font-variant-numeric:tabular-nums}
+.metric small{display:block;font-size:12px;color:var(--muted);font-family:var(--body)}
+.chips{display:flex;flex-wrap:wrap;gap:4px 6px}
+.chip{font:400 15px var(--body);color:var(--muted)}
+.chip:not(:last-child)::after{content:","}
+</style>
+<section class="sec page" data-page="projects" data-title="Projects and skills" hidden>
+  <div class="wrap">
+    <div class="sec-h"><span>02</span><h2>Projects</h2></div>
+    <div class="grid">
+      <article class="card">
+        <div class="tag">Machine Learning, 2025</div>
+        <h3>Smart Product Pricing</h3>
+        <p>Built for the Amazon ML Challenge 2025. Predicts product prices by combining text features from listings with image features from a ResNet-18, then feeding both into a LightGBM model.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">LightGBM</span><span class="chip">TF-IDF</span><span class="chip">ResNet-18</span></div>
+        
+      </article>
+      <article class="card">
+        <div class="tag">Data Science Internship, Finlatics</div>
+        <h3>Customer Conversion Model</h3>
+        <p>Cleaned and modelled 41,000+ customer records to find who converts. Compared logistic regression with random forest, then turned the high-converting segments into dashboards for the business team.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Random Forest</span><span class="chip">BI dashboards</span></div>
+        <div class="metric"><div><b>84%</b><small>accuracy</small></div><div><b>0.91</b><small>ROC-AUC</small></div><div><b>15-18%</b><small>projected ROI lift</small></div></div>
+      </article>
+      <article class="card">
+        <div class="tag">Market Sizing, Atlast</div>
+        <h3>Hydrogen-Cell Vehicle Viability</h3>
+        <p>Compared 6 to 7 adventure motorcycle types using three years of Indian market data to judge where a hydrogen-cell powertrain could work. Also covered cargo autos and standard bikes, and fed a 5-year company roadmap.</p>
+        <div class="chips"><span class="chip">Market research</span><span class="chip">Excel</span><span class="chip">Strategy</span></div>
+        <div class="metric"><div><b>3 yrs</b><small>of Indian market data</small></div><div><b>5 yr</b><small>roadmap input</small></div></div>
+      </article>
+      <article class="card">
+        <div class="tag">Personal Project</div>
+        <h3>GenAI-Powered Financial Assistant</h3>
+        <p>A chat-style assistant for finance questions, built on the Gemini API with a Python back end and a JavaScript front end, developed in Project IDX.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Gemini API</span><span class="chip">JavaScript</span></div>
+      </article>
+      <article class="card">
+        <div class="tag">Final-Year Project, VNRVJIET</div>
+        <h3>Speed Control of BLDC Motors Using AI Techniques</h3>
+        <p>Analysed the parameters that drive speed control in brushless DC motors and how AI techniques can improve on conventional control. My engineering roots, and the reason I think in systems and signals.</p>
+        <div class="chips"><span class="chip">Control systems</span><span class="chip">AI techniques</span><span class="chip">EEE</span></div>
+      </article>
+    </div>
+    <style>
+    .gh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:22px 24px}
+    .gh .tag{font:italic 400 15px var(--body);color:var(--muted)}
+    .gh h3{font-size:21px;margin:4px 0 2px}
+    .gh p{margin:0;color:var(--muted);font-size:17px}
+    </style>
+    <div class="gh">
+      <div>
+        <div class="tag">Project Repositories</div>
+        <h3>GitHub</h3>
+      </div>
+      <a class="btn primary" id="gitlink" href="https://github.com/AkshayaBe" rel="noopener">github.com/AkshayaBe</a>
+    </div>
+    <div class="sec-h" id="skills" style="margin-top:64px;scroll-margin-top:72px"><h2>Skills and Tools</h2></div>
+    <div class="skills">
+      <div><h3>Data Analysis</h3><div class="chips"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Excel</span><span class="chip">A/B testing (learning)</span></div></div>
+      <div><h3>Modelling</h3><div class="chips"><span class="chip">Logistic regression</span><span class="chip">Random forest</span><span class="chip">LightGBM</span><span class="chip">Forecasting</span></div></div>
+      <div><h3>Reporting</h3><div class="chips"><span class="chip">Power BI</span><span class="chip">PowerPoint</span><span class="chip">Market research</span><span class="chip">Figma</span><span class="chip">Canva</span></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.tl li{display:grid;grid-template-columns:150px 1fr;gap:8px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.tl li:first-child{padding-top:0}
+.tl .when{font:500 13px var(--mono);color:var(--muted);padding-top:4px}
+.tl h3{font-size:20px}
+.tl .org{color:var(--accent);font-weight:500}
+.tl ul{margin:10px 0 0;padding-left:18px;color:var(--ink);font-size:17px}
+.tl ul li{display:list-item;border:0;padding:2px 0;grid-template-columns:none}
+@media (max-width:620px){.tl li{grid-template-columns:1fr}}
+</style>
+<section class="sec page" data-page="work" data-title="Work" hidden>
+  <div class="wrap">
+    <div class="sec-h"><span>01</span><h2>Work</h2></div>
+    <ol class="tl">
+      <li>
+        <div class="when">Mar to Sep 2026</div>
+        <div>
+          <h3>Data and Partnerships, <span class="org">Worldview Education</span></h3>
+          <ul>
+            <li>Built a database of 1,000+ North Indian schools and ran outreach to all of them for Harvard Model United Nations India.</li>
+            <li>Helped bring 1,100+ student registrations, with reach up by about 85% after the added data.</li>
+            <li>Handled partnership talks, vendor selection and on-ground logistics as part of the core team.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">Jun to Sep 2025</div>
+        <div>
+          <h3>Growth Analytics Intern, <span class="org">Frost &amp; Sullivan</span></h3>
+          <ul>
+            <li>Gathered and tracked multi-source market data in Excel to support strategic research reports.</li>
+            <li>Built a PowerPoint generator that turns Google News clippings into slides using the firm's in-house AI, and pitched it to stakeholders in an internal challenge.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">Oct to Dec 2024</div>
+        <div>
+          <h3>Data Science Intern, <span class="org">Finlatics</span></h3>
+          <ul>
+            <li>Modelled customer conversion on 41,000+ records with Python and SQL, and built BI dashboards for the results.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">1 month</div>
+        <div>
+          <h3>Founders' Office, <span class="org">Atlast</span></h3>
+          <ul>
+            <li>Researched hydrogen-cell vehicle segments and helped draft the company's 5-year roadmap.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">2023 to 2025</div>
+        <div>
+          <h3>Graphic Designer, <span class="org">Stentorian, Turing Hut, Hult Prize</span></h3>
+          <ul>
+            <li>Designed visuals for club events and campaigns in Figma and Canva.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
+.skills h3{font:700 19px var(--display);color:var(--ink);margin-bottom:10px}
+</style>
+
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:40px}
+.two h3{font-size:21px;margin-bottom:14px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.list li{padding-left:18px;position:relative;font-size:17px}
+.list li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:2px;background:var(--mark)}
+.list span{color:var(--muted)}
+</style>
+<section class="sec page" data-page="more" data-title="Certifications and leadership" hidden>
+  <div class="wrap">
+    <div class="sec-h"><h2>Certifications and Leadership</h2></div>
+    <div class="two">
+      <div>
+        <h3>Certifications</h3>
+        <ul class="list">
+          <li>Business Intelligence and Data Analytics<span>, Google (in progress)</span></li>
+          <li>Excel for Business<span>, Goldman Sachs</span></li>
+          <li>Financial Markets<span>, Yale</span></li>
+          <li>Strategy Consulting Simulation<span>, BCG</span></li>
+          <li>Finance<span>, ACMEGrade</span></li>
+          <li>Energy Literacy Training<span>, Energy Swaraaj Foundation</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Leadership</h3>
+        <ul class="list">
+          <li>Chairperson at Stentorian: The English Literary Club of VNRVJIET<span>, launched large-scale events such as Literovia and VJMUN.</span></li>
+          <li>Co-Campus Director, Hult Prize at VNRVJIET</li>
+          <li>Social Media Head, Turing Hut<span>, Competitive Programming Club</span></li>
+          <li>Core Team, Harvard Model United Nations India 2026<span>, Operations and Partnerships</span></li>
+          <li>Finalist, MEGATHON 2024<span>, IIIT Hyderabad</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="sec-h" style="margin-top:64px"><h2>Hobbies and Interests</h2></div>
+    <style>.grid.hob{grid-template-columns:repeat(4,minmax(0,1fr))}@media (max-width:1000px){.grid.hob{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:560px){.grid.hob{grid-template-columns:1fr}}</style>
+    <div class="grid hob">
+      <article class="card">
+                <h3>Writing</h3>
+        <p>I wrote a coffee-table poetry book called <a href="https://amzn.in/d/0bt8SOCh" rel="noopener"><i>Clustered</i></a>. It is a collection of twenty-one original poems that I'd written over the course of three years.</p>
+      </article>
+      <article class="card">
+                <h3>Films, Books and Podcasts</h3>
+        <p>Stories are my favorite kind of consumerism. I like breaking them down into short, opinionated reviews.</p>
+        <p>I also actively follow Nikhil Kamath's WTF podcast and Daybreak by The Ken, and my absolute guilty pleasure is Rotten Mango by Stephanie Soo.</p>
+        <p>Find me on <a href="https://boxd.it/nSd0f" rel="noopener">Letterboxd</a> and <a href="https://www.goodreads.com/akshaya3roy" rel="noopener">Goodreads</a>.</p>
+      </article>
+      <article class="card">
+                <h3>Languages and Editing</h3>
+        <p>I grew up speaking four languages, and so I do freelance copy editing and proofreading when I can.</p>
+      </article>
+      <article class="card">
+        <h3>Topics I Can Keep Talking About</h3>
+        <p>Finance, the latest in tech, filmmaking, and sci-fi/fantasy books, to name a few.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--accent-soft);border-radius:4px;padding:36px 28px}
+.contact h2{font-size:clamp(26px,4vw,34px);margin-bottom:10px}
+.contact p{margin:0 0 22px;max-width:52ch}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.links:empty{display:none}
+.note{font:400 16px/1.7 var(--body);color:var(--ink);margin:0}
+.note a[href^="tel:"]{font-size:.88em;letter-spacing:.02em}
+.foot{padding:32px 0 56px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+.foot-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+</style>
+<section class="sec page" data-page="contact" data-title="Contact" hidden>
+  <div class="wrap">
+    <div class="contact">
+      <h2>Let's Talk!</h2>
+      <p>I'm open to analyst roles and internships in data, product and business analytics. If my portfolio is relevant, I'd be glad to hear from you. You can reach out to me on:</p>
+      <div class="links" id="links"></div>
+      <p class="note" id="mailshow"></p>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<script>
+/* Fill these in and the buttons appear. Empty values stay hidden. */
+const CONTACT = { email:"akshayaabanoth@gmail.com", phone:"+91 95022 70341", linkedin:"", resume:"" };
+const box = document.getElementById('links');
+const defs = [
+  ['linkedin','LinkedIn',v=>v],
+  ['resume','Resume',v=>v],
+  ['email','Email',v=>'mailto:'+v],
+  ['phone','Call',v=>'tel:'+v.replace(/[^+\d]/g,'')]
+];
+const show = document.getElementById('mailshow');
+[['email','Email',v=>'mailto:'+v],['phone','Phone',v=>'tel:'+v.replace(/[^+\d]/g,'')]].forEach(([k,label,f])=>{
+  const v = CONTACT[k]; if(!v) return;
+  const line = document.createElement('div');
+  line.append(label + ': ');
+  const a = document.createElement('a'); a.href = f(v); a.textContent = v;
+  line.appendChild(a); show.appendChild(line);
+});
+
+/* Page router: each section is its own page, chosen by the plain hash (#work, #experience ...). */
+const order = ['home','work','projects','more','contact'];
+const pages = {};
+document.querySelectorAll('.page').forEach(p => pages[p.dataset.page] = p);
+const names = {home:'Home',projects:'Projects and Skills',work:'Work',more:'Certifications and Leadership',contact:'Contact'};
+order.slice(1).forEach((k,i) => {
+  const prev = order[i], next = order[i+2];
+  const bar = document.createElement('div');
+  bar.className = 'next';
+  const a = document.createElement('a'); a.href = '#' + prev; a.textContent = '\u2190 ' + names[prev];
+  bar.appendChild(a);
+  if(next){ const b = document.createElement('a'); b.href = '#' + next; b.textContent = names[next] + ' \u2192'; bar.appendChild(b); }
+  pages[k].querySelector('.wrap').appendChild(bar);
+});
+function route(){
+  let k = location.hash.replace('#',''), anchor = null;
+  if(k === 'skills'){ k = 'projects'; anchor = 'skills'; }
+  if(!pages[k]) k = 'home';
+  for(const n in pages) pages[n].hidden = (n !== k);
+  document.querySelectorAll('.nav ul a').forEach(a => {
+    if(a.getAttribute('href') === '#' + k) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
+  });
+  document.title = k === 'home' ? 'Akshaya Banoth portfolio' : names[k] + ' | Akshaya Banoth';
+  if(anchor) document.getElementById(anchor).scrollIntoView(); else window.scrollTo(0,0);
+}
+addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>
